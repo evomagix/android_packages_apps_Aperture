@@ -1,16 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: 2026 bitDroid
+     SPDX-FileCopyrightText: CustomOS
      SPDX-License-Identifier: Apache-2.0
 -->
-<!-- bitDroid: natural colorful icon, each app in its own colors -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp" android:height="108dp"
-    android:viewportWidth="108" android:viewportHeight="108">
-    <path android:fillType="evenOdd" android:fillColor="#FF455A64" android:pathData="M28.00,54.00 a26.00,26.00 0 1,0 52.00,0 a26.00,26.00 0 1,0 -52.00,0 Z" />
-    <path android:fillType="evenOdd" android:fillColor="#FF90CAF9" android:pathData="M35.00,54.00 a19.00,19.00 0 1,0 38.00,0 a19.00,19.00 0 1,0 -38.00,0 Z" />
-    <path android:fillType="evenOdd" android:fillColor="#FF0D47A1" android:pathData="M40.00,54.00 a14.00,14.00 0 1,0 28.00,0 a14.00,14.00 0 1,0 -28.00,0 Z" />
-    <path android:fillType="evenOdd" android:fillColor="#FF061A3A" android:pathData="M47.00,54.00 a7.00,7.00 0 1,0 14.00,0 a7.00,7.00 0 1,0 -14.00,0 Z" />
-    <path android:fillType="evenOdd" android:fillColor="#FFFFFFFF" android:pathData="M44.80,48.00 a3.20,3.20 0 1,0 6.40,0 a3.20,3.20 0 1,0 -6.40,0 Z" />
-    <path android:fillType="evenOdd" android:fillColor="#FFFFB74D" android:pathData="M72.00,34.00 a3.00,3.00 0 1,0 6.00,0 a3.00,3.00 0 1,0 -6.00,0 Z" />
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M38.50,41.50 H69.50 A8.50,8.50 0 0,1 78.00,50.00 V65.00 A8.50,8.50 0 0,1 69.50,73.50 H38.50 A8.50,8.50 0 0,1 30.00,65.00 V50.00 A8.50,8.50 0 0,1 38.50,41.50 Z M43,41.5 L46.2,35.5 A3,3 0 0,1 48.8,34 H59.2 A3,3 0 0,1 61.8,35.5 L65,41.5 Z"
+        android:fillColor="#26000000"
+        android:fillType="evenOdd" />
+    <path
+        android:pathData="M38.50,39.00 H69.50 A8.50,8.50 0 0,1 78.00,47.50 V62.50 A8.50,8.50 0 0,1 69.50,71.00 H38.50 A8.50,8.50 0 0,1 30.00,62.50 V47.50 A8.50,8.50 0 0,1 38.50,39.00 Z M43,39 L46.2,33.2 A2.8,2.8 0 0,1 48.7,31.8 H59.3 A2.8,2.8 0 0,1 61.8,33.2 L65,39 Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M42.50,55.00 a11.50,11.50 0 1,0 23.00,0 a11.50,11.50 0 1,0 -23.00,0 Z"
+        android:fillColor="#FF1E293B" />
+    <path
+        android:pathData="M45.80,55.00 a8.20,8.20 0 1,0 16.40,0 a8.20,8.20 0 1,0 -16.40,0 Z"
+        android:fillColor="#FF38BDF8" />
+    <path
+        android:pathData="M49.40,55.00 a4.60,4.60 0 1,0 9.20,0 a4.60,4.60 0 1,0 -9.20,0 Z"
+        android:fillColor="#FF0F172A" />
+    <path
+        android:pathData="M49.70,52.40 a1.70,1.70 0 1,0 3.40,0 a1.70,1.70 0 1,0 -3.40,0 Z"
+        android:fillColor="#E6FFFFFF" />
+    <path
+        android:pathData="M67.40,46.00 a2.10,2.10 0 1,0 4.20,0 a2.10,2.10 0 1,0 -4.20,0 Z"
+        android:fillColor="#FF38BDF8" />
 </vector>
